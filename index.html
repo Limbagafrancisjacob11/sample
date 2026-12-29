@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Portfolio | IT Student</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <a href="#home" class="logo">My<span>Portfolio</span></a>
+    <nav id="nav-menu">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <!-- Hero / Welcome Section -->
+  <section id="home" class="hero">
+    <div class="hero-content fade-in">
+      <p class="greeting">Hello, I'm</p>
+      <h1>Francis Limbaga </h1>
+      <p class="intro">
+        A college IT student passionate about web development, clean code, and building practical digital solutions.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-image fade-in">
+      <!-- Replace src with your own photo file (e.g., "profile.jpg") -->
+      <img src="https://via.placeholder.com/280/1d4ed8/ffffff?text=Your+Photo" alt="Student Profile Picture" />
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="section bg-light">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-card reveal">
+      <p>
+        I am currently pursuing a Bachelor of Science in Information Technology. I enjoy turning ideas into
+        responsive websites and simple software tools while continuously learning modern web standards,
+        databases, and programming fundamentals.
+      </p>
+      <p>
+        Outside of coursework, I build small personal projects to sharpen my skills in HTML, CSS, JavaScript,
+        and version control with Git and GitHub.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-grid reveal">
+      <div class="skill-item">
+        <div class="skill-info">
+          <span>HTML5</span>
+          <span>90%</span>
+        </div>
+        <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-info">
+          <span>CSS3</span>
+          <span>85%</span>
+        </div>
+        <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-info">
+          <span>JavaScript</span>
+          <span>75%</span>
+        </div>
+        <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-info">
+          <span>Python</span>
+          <span>70%</span>
+        </div>
+        <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-info">
+          <span>Git & GitHub</span>
+          <span>80%</span>
+        </div>
+        <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-info">
+          <span>SQL / Databases</span>
+          <span>65%</span>
+        </div>
+        <div class="progress-bar"><div class="progress" data-width="65%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section bg-light">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <h3>Student Task Manager</h3>
+        <p>A simple to-do list web app that lets students add, complete, and filter daily assignments using LocalStorage.</p>
+        <span class="tag">HTML / CSS / JS</span>
+        <a href="#" class="project-link">View Code →</a>
+      </div>
+
+      <div class="project-card reveal">
+        <h3>Campus Event Webpage</h3>
+        <p>A responsive event landing page with a schedule layout, registration preview, and mobile navigation menu.</p>
+        <span class="tag">HTML / CSS</span>
+        <a href="#" class="project-link">View Code →</a>
+      </div>
+
+      <div class="project-card reveal">
+        <h3>Basic Grade Calculator</h3>
+        <p>An interactive calculator built to compute weighted semester averages and display instant GPA feedback.</p>
+        <span class="tag">JavaScript</span>
+        <a href="#" class="project-link">View Code →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Contact Me</h2>
+    <form id="contact-form" class="contact-form reveal">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      <p id="form-status" class="form-status"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Alex Rivera | IT Student Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
